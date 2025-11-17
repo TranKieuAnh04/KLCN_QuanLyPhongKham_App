@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(where:*)",
+      "Bash(\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" \"C:\\Users\\PC\\Downloads\\L7\\KhoanLuanCuNhan\\PhongKham\\PhongKham.sln\" /p:Configuration=Release /t:Rebuild)",
+      "Bash(\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" \"C:\\Users\\PC\\Downloads\\L7\\KhoanLuanCuNhan\\PhongKham\\PhongKham.sln\" /p:Configuration=Release)",
+      "Bash(build.bat)",
+      "Bash(cmd.exe /c build.bat)",
+      "Bash(\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" PhongKham.sln \"-p:Configuration=Release\" \"-verbosity:minimal\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
